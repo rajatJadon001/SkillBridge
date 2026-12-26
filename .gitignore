@@ -1,0 +1,29 @@
+# Ignore ALL environment files in every folder
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Ignore dependencies
+node_modules/
+**/node_modules/
+
+# Ignore files and database documentation
+/files/
+/DATABASE.md
+
+# Ignore build files
+dist/
+build/
+coverage/
+
+# Ignore logs
+*.log
+
+# Ignore IDE settings
+.vscode/
+.idea/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
